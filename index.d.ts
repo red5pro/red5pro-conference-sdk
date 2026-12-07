@@ -442,6 +442,8 @@ declare class MediaStreamManager {
     getDeviceList(): Promise<DeviceList>;
     switchAudioDeviceWithTrackReplacement(audioDeviceId: string, whipClient: WHIPClient | null): Promise<MediaStream | null>;
     switchVideoDeviceWithTrackReplacement(videoDeviceId: string, whipClient: WHIPClient | null): Promise<MediaStream | null>;
+    /** Stop the camera track now in use, including the one behind the virtual background. */
+    private releaseCurrentCamera;
     /**
      * Set current stream and apply noise suppression if enabled
      * This method should be used instead of directly setting currentMediaStream
