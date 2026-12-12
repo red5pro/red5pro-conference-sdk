@@ -1,6 +1,6 @@
 {
     "name": "red5pro-conference-sdk",
-    "version": "1.0.11",
+    "version": "1.0.12",
     "description": "Red5 Pro Conference SDK",
     "homepage": "https://www.red5.net",
     "author": "Infrared5 Inc.",
@@ -24,7 +24,7 @@
         "deepfilternet3-noise-filter": "^1.3.0",
         "jszip": "^3.10.1",
         "loglevel": "^1.9.2",
-        "pubnub": "^10.2.5",
+        "pubnub": "^13.1.3",
         "red5pro-webrtc-sdk": "^15.0.0"
     },
     "keywords": [

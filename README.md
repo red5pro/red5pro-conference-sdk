@@ -17,7 +17,7 @@ import { ConferenceClient, ConferenceEvents } from 'red5pro-conference-sdk';
 Or with script tags. Load PubNub first; the SDK bundle already includes the Red5 WebRTC SDK.
 
 ```html
-<script src="https://cdn.pubnub.com/sdk/javascript/pubnub.10.2.5.min.js"></script>
+<script src="https://cdn.pubnub.com/sdk/javascript/pubnub.13.1.3.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/red5pro-conference-sdk@1/red5pro-conference-sdk.min.js"></script>
 <script>
   const { ConferenceClient, ConferenceEvents } = red5proConferenceSdk;
