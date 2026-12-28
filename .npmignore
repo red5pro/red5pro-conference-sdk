@@ -17,3 +17,12 @@ node_modules
 examples
 build
 src
+
+# repository tooling
+.github
+AGENTS.md
+CLAUDE.md
+CONTRIBUTING.md
+.trivyignore.yaml
+.yamllint.yml
+pack.json
